@@ -1,0 +1,9 @@
+# Smithery remote MCP server configuration for 52juben-public-showcase
+runtime: container
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties: {}
+  exampleConfig: {}
+remoteUrl: https://52juben.com/show/api/public/mcp

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.moniankai/52juben-public-showcase",
+  "description": "Read-only MCP server for Chinese vertical short-drama & AI comic-drama scripts, breakdowns, Hongguo radar, and screenplay linting (52juben.com).",
+  "repository": {
+    "url": "https://github.com/moniankai/short-drama-script-standard",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://52juben.com/show/api/public/mcp"
+    }
+  ]
+}
