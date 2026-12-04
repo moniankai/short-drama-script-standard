@@ -79,6 +79,8 @@
 
 ## 远程只读 MCP Server 接入（Claude Desktop / Cursor / Windsurf / Smithery / Glama）
 
+> **[Verified Glama MCP Connector Listing](https://glama.ai/mcp/connectors/com.52juben/52juben-short-drama-and-ai-comic-drama-showcase)** — Browse all 6 tools, inspect the **TDQS** tool definition quality score, inspect live endpoint health, and test calls online via the [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
 `52juben.com` 提供免登录、零写库、公开只读 **Streamable-HTTP MCP Server**（协议版本 `2025-03-26`）：
 
 - **Endpoint**: `https://52juben.com/show/api/public/mcp`
